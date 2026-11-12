@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Diogo Henrique</h1>
-<h3 align="center">Quality Assurence | Cypress | Testes de API | Postman</h3>
+<h3 align="center">Quality Assurance | QA | Analista de Testes | Analista de Qualidade de Software | Testes de API (Postman) | Cypress | Javascript | JIRA | Scrum | SQL | GIT</h3>
 
 <p align="center">
   <a href="https://br.linkedin.com/in/diogo-henrique-santana-de-jesus-7a9ba5275" target="_blank">
@@ -14,13 +14,13 @@
 
 ### 🙎🏽‍♂️ Sobre mim
 
-QA em transição buscando minha primeira oportunidade oficial em QA/Testes de Software.
-
-Executo testes funcionais e exploratórios para reproduzir bugs, documentando evidências com logs, prints e passos para reproduzir. Desenvolvo projetos pessoais de automação com Cypress validando APIs REST e fluxos críticos.
-
-**Conhecimento prático em:** Testes Manuais, Testes de API com Postman, SQL, Cypress para automação E2E, Gherkin/BDD, Jira, Git, Metodologias Ágeis/Scrum, Testes Mobile e DevTools.
-
-**Perfil:** Analítico, detalhista, boa comunicação e senso de dono. Disponibilidade integral comercial com início imediato.
+Formado em Análise e Desenvolvimento de Sistemas (2023) e pós-graduando em Testes e Qualidade de Software (2026), Atuo em projetos corporativos combinando testes manuais, automação e visão analítica para encontrar falhas antes que cheguem ao usuário. Unindo visão analítica, experiência prática em sustentação e foco na qualidade das entregas.
+ 
+Realizo testes funcionais e exploratórios para reprodução de bugs, documentando evidências com logs, prints e passos para reprodução, contribuindo para diagnósticos assertivos e resolução eficiente de problemas.
+ 
+Possuo conhecimento prático em Testes Manuais, Testes Exploratórios, Testes Funcionais, Testes de API com Postman, SQL, automação E2E com Cypress, Gherkin/BDD, Jira, Git, DevTools e metodologias ágeis/Scrum e Kanban, e também ferramentas de IA como o Claude Code.
+ 
+Tenho inglês intermediário para leitura de documentação técnica, troubleshooting e interação com times globais.
 
 📍 **Localização:** São Paulo/SP | **Modelo:** Remoto ou Híbrido.
 
@@ -46,7 +46,7 @@ Executo testes funcionais e exploratórios para reproduzir bugs, documentando ev
 
 ### 📫 Como me achar
 
-- **LinkedIn:** [https://br.linkedin.com/in/diogo-henrique-santana-de-jesus-7a9ba5275](https://br.linkedin.com/in/diogo-henrique-santana-de-jesus-7a9ba5275)
+- **LinkedIn:** [https://www.linkedin.com/in/diogoh-jesus/](https://www.linkedin.com/in/diogoh-jesus/)
 - **Email:** diogosantana917@gmail.com
 
 <p align="center"> 
