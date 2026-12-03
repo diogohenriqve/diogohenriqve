@@ -29,7 +29,7 @@ Tenho inglês intermediário para leitura de documentação técnica, troublesho
 **Testes & Automação**  
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-17202C?style=for-the-badge&logo=playwright&logoColor=white)
-![Jest](https://img.shields.io/badge/Playwright-17202C?style=for-the-badge&logo=jest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-17202C?style=for-the-badge&logo=jest&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-17202C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Gherkin](https://img.shields.io/badge/Gherkin-8451A1?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
@@ -47,7 +47,7 @@ Tenho inglês intermediário para leitura de documentação técnica, troublesho
 ![Claude](https://img.shields.io/badge/Claude-17202C?style=for-the-badge&logo=claude&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-4479A1?style=for-the-badge&logo=docker&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4479A1?style=for-the-badge&logo=mongodb&logoColor=white)
 ![DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Mobile Testing](https://img.shields.io/badge/Mobile-Testing-34A853?style=for-the-badge)
 
