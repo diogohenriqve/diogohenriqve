@@ -47,8 +47,8 @@ Tenho inglês intermediário para leitura de documentação técnica, troublesho
 ![Docker](https://img.shields.io/badge/Docker-4479A1?style=for-the-badge&logo=docker&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4479A1?style=for-the-badge&logo=mongodb&logoColor=white)
-![DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-8451A1?style=for-the-badge&logo=confluence&logoColor=white)
+![DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 ---
 
