@@ -38,7 +38,6 @@ Tenho inglês intermediário para leitura de documentação técnica, troublesho
 **Gestão & Versionamento**  
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-17202C?style=for-the-badge&logo=bitbucket&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-8451A1?style=for-the-badge&logo=confluence&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge)
 
@@ -49,7 +48,7 @@ Tenho inglês intermediário para leitura de documentação técnica, troublesho
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4479A1?style=for-the-badge&logo=mongodb&logoColor=white)
 ![DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Mobile Testing](https://img.shields.io/badge/Mobile-Testing-34A853?style=for-the-badge)
+![Confluence](https://img.shields.io/badge/Confluence-8451A1?style=for-the-badge&logo=confluence&logoColor=white)
 
 ---
 
